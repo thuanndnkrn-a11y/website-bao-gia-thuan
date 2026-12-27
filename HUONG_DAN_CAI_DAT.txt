@@ -1,0 +1,33 @@
+CỬA HÀNG THIẾT BỊ ĐIỆN THUẦN – PWA
+
+Bộ này đã chuyển website báo giá hiện tại thành bộ PWA có manifest, biểu tượng ứng dụng và service worker để lưu bộ giao diện dùng lại khi offline.
+
+CÁCH ĐƯA LÊN VERCEL
+1. Giải nén ZIP.
+2. Tạo GitHub repository mới (ví dụ: bao-gia-thuan-pwa).
+3. Tải toàn bộ nội dung thư mục này lên repository, bảo đảm index.html nằm ở thư mục gốc.
+4. Vào Vercel, chọn Add New > Project, Import repository vừa tải lên.
+5. Framework Preset: Other; Build Command để trống; Output Directory: . ; Install Command để trống.
+6. Nhấn Deploy. Vercel sẽ cấp URL HTTPS.
+7. Mở URL đó trên điện thoại để cài ứng dụng.
+
+CÀI TRÊN ANDROID (Chrome)
+- Mở link website bằng Chrome.
+- Chọn menu ⋮ > Install app / Cài đặt ứng dụng (hoặc Add to Home screen).
+- Xác nhận cài đặt.
+
+CÀI TRÊN IPHONE (Safari)
+- Mở link bằng Safari.
+- Nhấn nút Chia sẻ.
+- Chọn Add to Home Screen / Thêm vào MH chính.
+- Nhấn Add.
+
+CÀI TRÊN WINDOWS (Chrome/Edge)
+- Mở link bằng Chrome hoặc Edge.
+- Chọn biểu tượng Install trên thanh địa chỉ hoặc menu > Install app.
+
+LƯU Ý QUAN TRỌNG
+- PWA cần chạy trên HTTPS; mở file HTML trực tiếp (file://) không thể cài như PWA.
+- Bản hiện tại vẫn lưu dữ liệu trên trình duyệt của từng thiết bị. PWA không tự đồng bộ sản phẩm/báo giá giữa điện thoại và máy tính.
+- Chưa kết nối Supabase trong bản HTML này. Không nhập service_role key vào website.
+- Trước khi dùng chính thức, hãy sao lưu dữ liệu hiện có bằng chức năng Sao lưu dữ liệu.
